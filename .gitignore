@@ -22,6 +22,9 @@ data/advancement_crm.db
 data/exports/*.csv
 !data/exports/.gitkeep
 
+# Internal reference docs (not needed for viewers)
+internal/
+
 # IDE
 .vscode/
 .idea/
