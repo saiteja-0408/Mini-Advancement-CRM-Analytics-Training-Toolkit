@@ -19,25 +19,20 @@ A complete, end-to-end portfolio project demonstrating skills in **Advancement S
 
 ## 📸 Screenshots
 
-> **Note:** Add your dashboard screenshots to the `screenshots/` folder and update these links.
-
-<!-- Uncomment and update paths after adding screenshots -->
-<!--
 ![Dashboard Overview](screenshots/dashboard-overview.png)
-*Main dashboard interface*
+*Main dashboard interface with sidebar and KPIs*
 
 ![Campaign Performance](screenshots/dashboard-campaign-performance.png)
-*Revenue analysis and trends*
+*Revenue analysis, trends, and campaign summaries*
 
 ![Alumni Engagement](screenshots/dashboard-alumni-engagement.png)
-*Engagement scoring and opportunities*
+*Engagement scoring, segments, and opportunities*
 
 ![Prospect Pipeline](screenshots/dashboard-prospect-pipeline.png)
-*Major gift pipeline management*
+*Major gift pipeline by stage and expected revenue*
 
 ![AI Chatbot](screenshots/dashboard-chatbot.png)
-*Interactive AI assistant*
--->
+*Interactive AI assistant answering data questions*
 
 ---
 
@@ -217,26 +212,6 @@ See `docs/report_catalog.md` for detailed specifications.
 ## 📝 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🚀 Push to GitHub
-
-Ready to share on GitHub? See [`GITHUB_SETUP.md`](GITHUB_SETUP.md) for complete instructions.
-
-**Quick push:**
-```bash
-./PUSH_TO_GITHUB.sh
-```
-
-Or manually:
-```bash
-git init
-git add .
-git commit -m "Initial commit: Complete Advancement CRM Analytics project"
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
 
 ---
 
